@@ -1,0 +1,50 @@
+:root {
+  --bg: #0f0d17;
+  --panel: #1a1726;
+  --text: #ece9f5;
+  --muted: #9a94b0;
+  --accent: #7c4dff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  max-width: 560px;
+  margin: 72px auto;
+  padding: 0 24px;
+}
+
+h1 { margin: 0; font-size: 2rem; }
+.sub { margin: 4px 0 32px; color: var(--muted); }
+
+#card {
+  padding: 28px;
+  border-radius: 14px;
+  background: var(--panel);
+  min-height: 200px;
+}
+
+#card small { color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; }
+#card h2 { margin: 12px 0; font-size: 1.4rem; line-height: 1.3; }
+#card p { color: var(--muted); line-height: 1.5; }
+
+.actions { display: flex; gap: 8px; margin-top: 16px; }
+
+button {
+  font: inherit;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--text);
+  cursor: pointer;
+}
+
+button.ghost { background: transparent; }
